@@ -18,8 +18,8 @@ public class Day02 {
 
     public static void run() throws IOException {
         String program = new String(Files.readAllBytes(Paths.get("inputs/input2.txt"))).trim();
-        LOGGER.info("Part 1: " + countDistance(program));
-        LOGGER.info("Part 2: " + countDistance(reorder(program)));
+        LOGGER.info(() -> "Part 1: %d".formatted(countDistance(program)));
+        LOGGER.info(() -> "Part 2: %d".formatted(countDistance(reorder(program))));
     }
 
     private static String reorder(String str) {

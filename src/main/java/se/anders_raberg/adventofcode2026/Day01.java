@@ -33,8 +33,8 @@ public class Day01 {
                 .map(Map.Entry::getKey) //
                 .reduce(1, Math::multiplyExact);
 
-        LOGGER.info("Part 1: " + part1);
-        LOGGER.info("Part 2: " + part2);
+        LOGGER.info(() -> "Part 1: %d".formatted(part1));
+        LOGGER.info(() -> "Part 2: %d".formatted(part2));
     }
 
 }
